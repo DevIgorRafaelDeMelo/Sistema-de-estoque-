@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Window x:Class="MeuSistemaDesktop.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tela de Login"
+        Height="600"
+        Width="500"
+        WindowStartupLocation="CenterScreen"
+        Background="#ECEFF1">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Width="350">
+            <TextBlock Text="Meu Sistema Desktop"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Foreground="#1976D2"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,30" />
+            <!-- Usuário -->
+            <Label Content="Usuário:"
+                   HorizontalAlignment="Center" />
+            <TextBox x:Name="txtUser"
+                     Width="320"
+                     Height="45"
+                     FontSize="18"
+                     Padding="10"
+                     Margin="0,0,0,25"
+                     HorizontalAlignment="Center" />
+            <!-- Senha -->
+            <Label Content="Senha:"
+                   HorizontalAlignment="Center" />
+            <PasswordBox x:Name="txtPass"
+                         Width="320"
+                         Height="45"
+                         FontSize="18"
+                         Padding="10"
+                         Margin="0,0,0,35"
+                         HorizontalAlignment="Center" />
+            <Button Content="Entrar"
+                    Width="180"
+                    Height="45"
+                    HorizontalAlignment="Center"
+                    Click="BtnLogin_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
